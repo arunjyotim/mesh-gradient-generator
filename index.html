@@ -1,39 +1,41 @@
 <!DOCTYPE html>
 <html lang="">
 <head>
-  <meta charset="utf-8">
+  <meta charset="utf-8">  
   <title>Mesh Gradient Generator</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="app-header">
     <h1>Mesh Gradient Generator</h1>
-    <div class="actions">
+    <div class="actions">  
       <button id="randomize-btn" type="button">Randomize</button>
       <button id="export-btn" type="button">Export CSS</button>
     </div>
   </header>
   <main class="app-layout">
     <section class="preview-pane">
-      <div id="mesh-preview" class="mesh-preview"></div>
+      <div id="mesh-preview" class="mesh-preview"></div>  
     </section>
     <aside class="controls-pane">
       <section class="control-group">
         <h2>Configuration</h2>
         <label for="blur-range">Blur Amount</label>
         <input id="blur-range" type="range" min="20" max="120" value="60">
-      </section>
+      </section>  
       <section class="control-group">
         <h2>Color Nodes</h2>
         <div id="nodes-list" class="nodes-list"></div>
         <button id="add-node-btn" type="button">Add Node</button>
       </section>
       <section class="control-group">
-        <h2>Generated CSS</h2>
+        <h2>Generated CSS</h2>  
         <textarea id="css-output" readonly></textarea>
       </section>
     </aside>
   </main>
   <script src="script.js"></script>
 </body>
-</html>
+</html>  
+
+
